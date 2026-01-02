@@ -1,0 +1,48 @@
+/* Parallax Layers */
+.parallax-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.layer-1 {
+    height: 15vh;
+    background: #2d3436;
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    transform: scaleX(1.5);
+    opacity: 0.8;
+    animation: wave 10s ease-in-out infinite alternate;
+}
+
+.layer-2 {
+    height: 25vh;
+    background: #636e72;
+    border-radius: 40% 60% 0 0 / 100% 100% 0 0;
+    transform: scaleX(1.1);
+    opacity: 0.3;
+    z-index: -2;
+    animation: wave 15s ease-in-out infinite alternate-reverse;
+}
+
+.layer-3 {
+    height: 35vh;
+    background: #b2bec3;
+    border-radius: 30% 70% 0 0 / 100% 100% 0 0;
+    transform: scaleX(1.2);
+    opacity: 0.1;
+    z-index: -3;
+    animation: wave 20s ease-in-out infinite alternate;
+}
+
+@keyframes wave {
+    from {
+        transform: scaleX(1.5) translateX(-5%);
+    }
+
+    to {
+        transform: scaleX(1.5) translateX(5%);
+    }
+}

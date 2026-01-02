@@ -1,0 +1,312 @@
+:root {
+    --primary: #ff6b81;
+    --secondary: #ff4757;
+    --text: #ffffff;
+    --glass: rgba(255, 255, 255, 0.1);
+    --gold: #ffd700;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CSS Stars */
+.stars {
+    width: 1px;
+    height: 1px;
+    background: transparent;
+    box-shadow: 1436px 1488px #FFF, 352px 511px #FFF, 641px 38px #FFF, 962px 15px #FFF, 803px 738px #FFF, 222px 446px #FFF, 966px 1678px #FFF, 185px 1315px #FFF, 245px 1336px #FFF, 1154px 531px #FFF, 1027px 590px #FFF, 1653px 331px #FFF, 1896px 1251px #FFF, 1604px 1699px #FFF, 537px 1720px #FFF, 1553px 469px #FFF, 1834px 1651px #FFF, 852px 878px #FFF, 223px 1054px #FFF, 785px 979px #FFF, 1192px 1319px #FFF, 1877px 391px #FFF, 285px 780px #FFF, 919px 1643px #FFF, 896px 392px #FFF, 219px 1379px #FFF, 193px 1886px #FFF, 1908px 165px #FFF, 1817px 746px #FFF, 933px 1400px #FFF, 648px 894px #FFF, 1591px 265px #FFF, 870px 696px #FFF, 1619px 1290px #FFF, 672px 208px #FFF, 139px 764px #FFF, 622px 969px #FFF, 1529px 46px #FFF, 1124px 189px #FFF, 127px 739px #FFF, 1868px 1868px #FFF, 1442px 616px #FFF, 1909px 909px #FFF, 1355px 1747px #FFF, 27px 210px #FFF, 1675px 217px #FFF, 1670px 1649px #FFF, 790px 1816px #FFF, 120px 32px #FFF, 0px 688px #FFF, 1218px 1744px #FFF, 1064px 326px #FFF, 1899px 1952px #FFF, 770px 1197px #FFF, 950px 877px #FFF, 1008px 970px #FFF, 1444px 851px #FFF, 947px 393px #FFF, 1169px 416px #FFF, 362px 1973px #FFF, 927px 1108px #FFF, 1570px 251px #FFF, 1814px 224px #FFF, 1430px 734px #FFF, 1410px 403px #FFF, 821px 640px #FFF, 1559px 1757px #FFF, 1664px 1859px #FFF, 1520px 165px #FFF, 1229px 45px #FFF, 58px 625px #FFF, 1364px 1748px #FFF, 949px 1795px #FFF, 1160px 1044px #FFF, 1533px 1378px #FFF, 317px 155px #FFF, 236px 1834px #FFF, 1240px 661px #FFF, 1026px 462px #FFF, 1724px 1372px #FFF, 1086px 1090px #FFF, 1023px 1214px #FFF, 1879px 1389px #FFF, 1665px 426px #FFF, 1493px 313px #FFF, 624px 716px #FFF, 329px 698px #FFF, 78px 1264px #FFF, 1123px 1233px #FFF, 301px 697px #FFF, 803px 1340px #FFF, 1930px 1546px #FFF, 470px 336px #FFF, 139px 1026px #FFF, 1256px 533px #FFF, 705px 1724px #FFF, 1605px 104px #FFF, 946px 927px #FFF, 634px 671px #FFF, 1992px 849px #FFF;
+    animation: animStar 50s linear infinite;
+    z-index: -10;
+}
+
+.stars::after {
+    content: " ";
+    position: absolute;
+    top: 2000px;
+    width: 1px;
+    height: 1px;
+    background: transparent;
+    box-shadow: 1436px 1488px #FFF, 352px 511px #FFF, 641px 38px #FFF, 962px 15px #FFF, 803px 738px #FFF, 222px 446px #FFF, 966px 1678px #FFF, 185px 1315px #FFF, 245px 1336px #FFF, 1154px 531px #FFF, 1027px 590px #FFF, 1653px 331px #FFF, 1896px 1251px #FFF, 1604px 1699px #FFF, 537px 1720px #FFF, 1553px 469px #FFF, 1834px 1651px #FFF, 852px 878px #FFF, 223px 1054px #FFF, 785px 979px #FFF, 1192px 1319px #FFF, 1877px 391px #FFF, 285px 780px #FFF, 919px 1643px #FFF, 896px 392px #FFF, 219px 1379px #FFF, 193px 1886px #FFF, 1908px 165px #FFF, 1817px 746px #FFF, 933px 1400px #FFF, 648px 894px #FFF, 1591px 265px #FFF, 870px 696px #FFF, 1619px 1290px #FFF, 672px 208px #FFF, 139px 764px #FFF, 622px 969px #FFF, 1529px 46px #FFF, 1124px 189px #FFF, 127px 739px #FFF, 1868px 1868px #FFF, 1442px 616px #FFF, 1909px 909px #FFF, 1355px 1747px #FFF, 27px 210px #FFF, 1675px 217px #FFF, 1670px 1649px #FFF, 790px 1816px #FFF, 120px 32px #FFF, 0px 688px #FFF, 1218px 1744px #FFF, 1064px 326px #FFF, 1899px 1952px #FFF, 770px 1197px #FFF, 950px 877px #FFF, 1008px 970px #FFF, 1444px 851px #FFF, 947px 393px #FFF, 1169px 416px #FFF, 362px 1973px #FFF, 927px 1108px #FFF, 1570px 251px #FFF, 1814px 224px #FFF, 1430px 734px #FFF, 1410px 403px #FFF, 821px 640px #FFF, 1559px 1757px #FFF, 1664px 1859px #FFF, 1520px 165px #FFF, 1229px 45px #FFF, 58px 625px #FFF, 1364px 1748px #FFF, 949px 1795px #FFF, 1160px 1044px #FFF, 1533px 1378px #FFF, 317px 155px #FFF, 236px 1834px #FFF, 1240px 661px #FFF, 1026px 462px #FFF, 1724px 1372px #FFF, 1086px 1090px #FFF, 1023px 1214px #FFF, 1879px 1389px #FFF, 1665px 426px #FFF, 1493px 313px #FFF, 624px 716px #FFF, 329px 698px #FFF, 78px 1264px #FFF, 1123px 1233px #FFF, 301px 697px #FFF, 803px 1340px #FFF, 1930px 1546px #FFF, 470px 336px #FFF, 139px 1026px #FFF, 1256px 533px #FFF, 705px 1724px #FFF, 1605px 104px #FFF, 946px 927px #FFF, 634px 671px #FFF, 1992px 849px #FFF;
+}
+
+.stars2 {
+    width: 2px;
+    height: 2px;
+    background: transparent;
+    box-shadow: 913px 546px #FFF, 564px 600px #FFF, 1586px 1497px #FFF, 602px 1572px #FFF, 613px 1854px #FFF, 1703px 1827px #FFF, 250px 1991px #FFF, 441px 1654px #FFF, 853px 1436px #FFF, 727px 308px #FFF, 1955px 294px #FFF, 881px 1055px #FFF, 495px 113px #FFF, 1766px 306px #FFF, 1209px 1517px #FFF, 1778px 1063px #FFF, 51px 1619px #FFF, 1428px 1634px #FFF, 1301px 648px #FFF, 1208px 1012px #FFF, 1401px 1378px #FFF, 1510px 645px #FFF, 1687px 1250px #FFF, 391px 1672px #FFF, 1245px 60px #FFF, 756px 1380px #FFF, 416px 448px #FFF, 127px 964px #FFF, 1086px 1807px #FFF, 300px 378px #FFF, 1655px 70px #FFF, 953px 1879px #FFF, 1214px 704px #FFF, 1675px 711px #FFF, 1557px 1147px #FFF, 703px 474px #FFF, 1377px 254px #FFF, 1291px 824px #FFF, 899px 790px #FFF, 963px 1669px #FFF, 788px 861px #FFF, 583px 967px #FFF, 1308px 1505px #FFF, 1404px 1617px #FFF, 1031px 837px #FFF, 1657px 1659px #FFF, 280px 1753px #FFF, 95px 1287px #FFF, 1058px 1829px #FFF, 1996px 337px #FFF;
+    animation: animStar 100s linear infinite;
+    z-index: -9;
+}
+
+.stars2::after {
+    content: " ";
+    position: absolute;
+    top: 2000px;
+    width: 2px;
+    height: 2px;
+    background: transparent;
+    box-shadow: 913px 546px #FFF, 564px 600px #FFF, 1586px 1497px #FFF, 602px 1572px #FFF, 613px 1854px #FFF, 1703px 1827px #FFF, 250px 1991px #FFF, 441px 1654px #FFF, 853px 1436px #FFF, 727px 308px #FFF, 1955px 294px #FFF, 881px 1055px #FFF, 495px 113px #FFF, 1766px 306px #FFF, 1209px 1517px #FFF, 1778px 1063px #FFF, 51px 1619px #FFF, 1428px 1634px #FFF, 1301px 648px #FFF, 1208px 1012px #FFF, 1401px 1378px #FFF, 1510px 645px #FFF, 1687px 1250px #FFF, 391px 1672px #FFF, 1245px 60px #FFF, 756px 1380px #FFF, 416px 448px #FFF, 127px 964px #FFF, 1086px 1807px #FFF, 300px 378px #FFF, 1655px 70px #FFF, 953px 1879px #FFF, 1214px 704px #FFF, 1675px 711px #FFF, 1557px 1147px #FFF, 703px 474px #FFF, 1377px 254px #FFF, 1291px 824px #FFF, 899px 790px #FFF, 963px 1669px #FFF, 788px 861px #FFF, 583px 967px #FFF, 1308px 1505px #FFF, 1404px 1617px #FFF, 1031px 837px #FFF, 1657px 1659px #FFF, 280px 1753px #FFF, 95px 1287px #FFF, 1058px 1829px #FFF, 1996px 337px #FFF;
+}
+
+.twinkling {
+    display: none;
+    /* Removed image dependency */
+}
+
+/* Generating random stars with less manual typing involves SCSS or JS, but here is a cleaner CSS-only approach using a small script content if needed or a better radial gradient background */
+
+body {
+    background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text);
+}
+
+@keyframes animStar {
+    from {
+        transform: translateY(0px);
+    }
+
+    to {
+        transform: translateY(-2000px);
+    }
+}
+
+/* Glassmorphism Card */
+.container {
+    perspective: 1000px;
+    z-index: 10;
+}
+
+.card {
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 3rem;
+    text-align: center;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    transform-style: preserve-3d;
+    animation: float 6s ease-in-out infinite;
+    max-width: 90%;
+    width: 500px;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.slide {
+    display: none;
+    animation: fadeIn 0.8s ease forwards;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.2rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.greeting {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.name {
+    font-size: 3.5rem;
+    font-weight: 700;
+    background: linear-gradient(to right, #f8a5c2, #ff6b81);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.nickname {
+    font-size: 2rem;
+    color: #dfe6e9;
+    -webkit-text-fill-color: #dfe6e9;
+    /* Override gradient for nickname if desired */
+    display: block;
+}
+
+.wish {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    color: #dfe6e9;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Cake CSS */
+.cake-container {
+    height: 100px;
+    width: 100px;
+    margin: 0 auto 2rem;
+    position: relative;
+    opacity: 0;
+    animation: scaleIn 1s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards 2s;
+}
+
+.cake {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100px;
+    height: 60px;
+    background: #6c5ce7;
+    border-radius: 10px 10px 5px 5px;
+    box-shadow: inset 0 -15px #a29bfe, inset 0 15px #74b9ff;
+}
+
+.cake::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 5px;
+    width: 90px;
+    height: 20px;
+    background: #ff7675;
+    border-radius: 10px;
+    box-shadow: 0 4px #d63031;
+}
+
+.candle {
+    position: absolute;
+    top: -35px;
+    left: 42px;
+    width: 15px;
+    height: 35px;
+    background: repeating-linear-gradient(45deg, #fdcb6e, #fdcb6e 5px, #d63031 5px, #d63031 10px);
+}
+
+.flame {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 15px;
+    background: #fdcb6e;
+    border-radius: 50% 50% 20% 20%;
+    box-shadow: 0 0 10px #e17055, 0 0 20px #fdcb6e;
+    animation: flicker 1s infinite alternate;
+}
+
+@keyframes flicker {
+    0% {
+        transform: translateX(-50%) skewX(2deg);
+        opacity: 0.9;
+    }
+
+    50% {
+        transform: translateX(-50%) skewX(-2deg);
+        opacity: 1;
+        height: 18px;
+    }
+
+    100% {
+        transform: translateX(-50%) skewX(2deg);
+        opacity: 0.9;
+    }
+}
+
+/* Button */
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, var(--secondary), var(--primary));
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    animation: fadeUp 1s ease forwards 2.5s;
+    box-shadow: 0 5px 15px rgba(255, 107, 129, 0.4);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 107, 129, 0.6);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 20;
+}

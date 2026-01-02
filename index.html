@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sravani (Diii)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layers.css">
+    <link rel="stylesheet" href="photo.css">
+    <link rel="stylesheet" href="bg.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="parallax-layer layer-1"></div>
+    <div class="parallax-layer layer-2"></div>
+    <div class="parallax-layer layer-3"></div>
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <audio id="bgm" loop>
+        <source src="bgm.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <div class="card">
+            <!-- Slide 1 -->
+            <div class="slide active" id="slide1">
+                <span class="greeting">Hey</span>
+                <h1 class="name" style="font-size: 3rem;">Sravani <span class="nickname">(Diii)</span></h1>
+                <p class="wish">I have something special to tell you...</p>
+                <button class="nextBtn" onclick="nextSlide(2)">Tap to Begin ❤️</button>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide" id="slide2">
+                <h2 class="slide-title">On this beautiful day...</h2>
+                <p class="wish">The world became a little brighter because you were born.</p>
+                <button class="nextBtn" onclick="nextSlide(3)">Continue ✨</button>
+            </div>
+
+            <!-- Slide 3 (Gallery) -->
+            <div class="slide" id="slide3">
+                <h2 class="slide-title">Captured Moments</h2>
+                <div class="gallery">
+                    <div class="gallery-item"><img src="bg1.jpg" alt="Memory 1"></div>
+                    <div class="gallery-item"><img src="bg2.jpg" alt="Memory 2"></div>
+                    <div class="gallery-item"><img src="bg3.jpg" alt="Memory 3"></div>
+                    <div class="gallery-item"><img src="bg4.jpg" alt="Memory 4"></div>
+                </div>
+                <button class="nextBtn" onclick="nextSlide(4)">More Wishes 💖</button>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slide" id="slide4">
+                <h2 class="slide-title">My Wish for You</h2>
+                <p class="wish">May your life be as sweet as the cake we're about to cut, and as bright as the stars
+                    above!</p>
+                <button class="nextBtn" onclick="nextSlide(5)">One last thing... 🎁</button>
+            </div>
+
+            <!-- Slide 5 (Final) -->
+            <div class="slide" id="slide5">
+                <div class="photo-container">
+                    <img src="sravani.jpg" alt="Sravani" class="photo">
+                </div>
+                <span class="greeting">Happy Birthday</span>
+                <h1 class="name">Sravani <span class="nickname">(Diii)</span></h1>
+                <p class="wish">May your day be filled with magic, laughter, and endless joy. You deserve the world!</p>
+                <div class="cake-container">
+                    <div class="cake">
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+                    </div>
+                </div>
+                <button id="celebrateBtn">Make a Wish ✨</button>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="confetti"></canvas>
+    <script src="script.js"></script>
+</body>
+
+</html>
