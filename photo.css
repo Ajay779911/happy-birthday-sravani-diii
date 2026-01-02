@@ -24,3 +24,10 @@
 .card {
     padding-top: 2rem;
 }
+
+@media (max-width: 600px) {
+    .photo-container {
+        width: 120px;
+        height: 120px;
+    }
+}
