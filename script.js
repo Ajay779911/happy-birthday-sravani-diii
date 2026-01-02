@@ -86,6 +86,32 @@ function nextSlide(slideNumber) {
     // Show target slide
     document.getElementById('slide' + slideNumber).classList.add('active');
 
+    // Handle Background Transitions
+    // Reset all backgrounds
+    document.querySelectorAll('.bg-layer').forEach(bg => {
+        bg.classList.remove('active');
+    });
+
+    // Activate specific background based on slide
+    // Slide 1: No specific BG (starts with stars/parallax)
+    // Slide 2: bg1
+    // Slide 3: bg2
+    // Slide 4: bg3
+    // Slide 5: bg4 or keep bg3? Let's use bg4.
+
+    if (slideNumber >= 2) {
+        // We map slide 2 -> bg-layer-1, slide 3 -> bg-layer-2, etc.
+        // So index = slideNumber - 1
+        const bgId = 'bg-layer-' + (slideNumber - 1);
+        const bgEl = document.getElementById(bgId);
+        if (bgEl) {
+            bgEl.classList.add('active');
+        } else {
+            // If we run out of BGs (e.g. Slide 5 maps to bg-layer-4), make sure it exists or fallback
+            // We added bg-layer-4 in HTML, so this should work for slide 5.
+        }
+    }
+
     // Attempt to play music on first interaction (Slide 1 -> 2)
     if (slideNumber === 2) {
         const audio = document.getElementById('bgm');

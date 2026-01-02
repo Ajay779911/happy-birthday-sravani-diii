@@ -96,8 +96,9 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     transform-style: preserve-3d;
     animation: float 6s ease-in-out infinite;
-    max-width: 90%;
-    width: 500px;
+    max-width: 500px;
+    width: 90%;
+    margin: 0 auto;
 }
 
 @keyframes float {
@@ -309,4 +310,34 @@ canvas {
     height: 100%;
     pointer-events: none;
     z-index: 20;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 1.5rem;
+        width: 95%;
+        margin: 0 10px;
+    }
+
+    .name {
+        font-size: 2.2rem;
+    }
+
+    .greeting {
+        font-size: 2rem;
+    }
+
+    .slide-title {
+        font-size: 1.8rem;
+    }
+
+    .wish {
+        font-size: 1rem;
+    }
+
+    /* Adjust button size for mobile touch targets */
+    button {
+        padding: 10px 25px;
+        font-size: 1rem;
+    }
 }

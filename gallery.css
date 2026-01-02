@@ -54,3 +54,34 @@
     z-index: 10;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
+
+@media (max-width: 600px) {
+    .gallery {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .gallery-item {
+        width: 45%;
+        max-width: 100px;
+        height: auto;
+        aspect-ratio: 3/4;
+    }
+
+    /* Reduce rotation on mobile to save space */
+    .gallery-item:nth-child(1) {
+        transform: rotate(-5deg);
+    }
+
+    .gallery-item:nth-child(2) {
+        transform: rotate(3deg);
+    }
+
+    .gallery-item:nth-child(3) {
+        transform: rotate(5deg);
+    }
+
+    .gallery-item:nth-child(4) {
+        transform: rotate(-3deg);
+    }
+}
